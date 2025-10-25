@@ -57,4 +57,37 @@ This project emphasizes responsive UI/UX design, modular frontend architecture, 
 
 A well-designed booking system improves **user satisfaction, conversion rates, and overall experience**. Clear navigation, intuitive interfaces, and responsive design reduce friction, helping users find and book properties quickly and efficiently. Prioritizing UX ensures that both desktop and mobile users have a seamless and enjoyable experience.
 
+---
+
+### Figma Design Specifications
+
+#### Color Styles
+
+- **Primary:** `#FF5A5F`
+- **Secondary:** `#008489`
+- **Background:** `#FFFFFF`
+- **Text:** `#222222`
+- **Secondary Text:** `#717171`
+
+#### Typography
+
+- **Primary Font:** Circular
+  - **Weight:** Medium (500)
+  - **Size:** 16px
+- **Headings:** Circular
+  - **Weight:** Bold (700)
+  - **Size:** 24px - 32px
+- **Secondary Text:** Circular
+  - **Weight:** Book (400)
+  - **Size:** 14px
+
+### Importance of Identifying Design Properties
+
+Defining color styles, typography, and other design properties from the mockups is crucial for several reasons:
+
+- **Consistency:** Ensures uniform styling across all pages and components.  
+- **Efficiency:** Reduces guesswork for developers when implementing the UI.  
+- **User Experience:** Maintains visual hierarchy, readability, and aesthetic appeal.  
+- **Collaboration:** Provides a clear reference for designers, frontend developers, and QA teams.  
+- **Scalability:** Helps in maintaining a design system that can be reused for future pages or projects.
 
