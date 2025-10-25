@@ -26,3 +26,35 @@ This project emphasizes responsive UI/UX design, modular frontend architecture, 
 - Ensure a user-friendly booking experience
 - Maintain clean, modular code and component reusability
 - Follow best practices for web development, accessibility, and testing
+
+---
+
+## UI/UX Design Planning
+
+### Design Goals
+
+- **Intuitive Booking Flow:** Ensure users can search, view, and book properties easily.  
+- **Visual Consistency:** Maintain consistent styling across pages and components.  
+- **Fast Loading Times:** Optimize images and components for performance.  
+- **Mobile Responsiveness:** Prioritize mobile-first design for accessibility on all devices.  
+
+### Key Features
+
+- Property search and filtering by location, price, and availability  
+- Detailed property viewing with images and descriptions  
+- Secure checkout process with payment confirmation  
+- User authentication and profile management  
+
+### Primary Pages
+
+| Page | Description |
+|------|-------------|
+| **Property Listing View** | Grid display of available properties with search filters and basic property info (image, price, location, rating) |
+| **Listing Detailed View** | Full property details including images, description, amenities, reviews, and booking form |
+| **Simple Checkout View** | Streamlined payment process and booking confirmation page |
+
+### Importance of User-Friendly Design
+
+A well-designed booking system improves **user satisfaction, conversion rates, and overall experience**. Clear navigation, intuitive interfaces, and responsive design reduce friction, helping users find and book properties quickly and efficiently. Prioritizing UX ensures that both desktop and mobile users have a seamless and enjoyable experience.
+
+
