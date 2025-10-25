@@ -91,3 +91,17 @@ Defining color styles, typography, and other design properties from the mockups 
 - **Collaboration:** Provides a clear reference for designers, frontend developers, and QA teams.  
 - **Scalability:** Helps in maintaining a design system that can be reused for future pages or projects.
 
+---
+
+## Project Roles and Responsibilities
+
+| Role | Responsibilities |
+|------|-----------------|
+| **Project Manager** | Oversees project timeline, coordinates the team, ensures deliverables are met, and manages communication between stakeholders and the development team. |
+| **Frontend Developers** | Implement UI components, ensure responsive design, maintain consistent styling, integrate APIs, and optimize user experience. |
+| **Backend Developers** | Build and maintain APIs, manage the database, implement business logic, and ensure secure and efficient data handling. |
+| **Designers** | Create mockups, maintain the design system, ensure UX quality, and provide assets for frontend implementation. |
+| **QA/Testers** | Write test cases, perform manual and automated testing, report bugs, and ensure that features meet requirements and acceptance criteria. |
+| **DevOps Engineers** | Manage deployment, configure CI/CD pipelines, monitor server infrastructure, and ensure application reliability and scalability. |
+| **Product Owner** | Define and prioritize requirements, represent stakeholders, and ensure the product delivers value to users. |
+| **Scrum Master** | Facilitate agile processes, organize meetings, remove blockers, and ensure smooth workflow within the team. |
