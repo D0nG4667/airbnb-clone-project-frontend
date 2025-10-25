@@ -105,3 +105,33 @@ Defining color styles, typography, and other design properties from the mockups 
 | **DevOps Engineers** | Manage deployment, configure CI/CD pipelines, monitor server infrastructure, and ensure application reliability and scalability. |
 | **Product Owner** | Define and prioritize requirements, represent stakeholders, and ensure the product delivers value to users. |
 | **Scrum Master** | Facilitate agile processes, organize meetings, remove blockers, and ensure smooth workflow within the team. |
+
+---
+
+## UI Component Patterns
+
+For the StayEase Airbnb Clone project, we plan to implement reusable and consistent UI components to ensure maintainability, scalability, and a seamless user experience.
+
+### Planned Components
+
+**1. Navbar**
+
+- **Elements:** Logo, search bar, user navigation (login/profile), responsive menu.
+- **Purpose:** Provides global navigation, ensures users can quickly access key areas of the app, and adapts to mobile and desktop screens.
+
+**2. Property Card**
+
+- **Elements:** Property image, price, location, rating, favorite button.
+- **Purpose:** Displays key property information in a visually appealing and concise manner. Supports responsiveness and reusability in property listing grids.
+
+**3. Footer**
+
+- **Elements:** Site links, company information, social media links, copyright.
+- **Purpose:** Provides additional navigation, company info, and legal information. Maintains consistent branding across all pages.
+
+### Design Principles
+
+- **Reusability:** Components are designed to be used across multiple pages.
+- **Consistency:** Uniform styling, typography, and spacing.
+- **Responsiveness:** Adapts to different screen sizes, from mobile to desktop.
+- **Accessibility:** Follows WCAG guidelines for accessible and inclusive design.
